@@ -1,0 +1,24 @@
+{
+  "name": "drive-trainer",
+  "version": "1.0.0",
+  "description": "SINAMICS G120 commissioning trainer - browser-based 3D drive simulator",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "npx serve out"
+  },
+  "dependencies": {
+    "@types/three": "^0.187.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  }
+}
